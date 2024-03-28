@@ -7,7 +7,7 @@ The absolute encoder used on these modules is a CTRE CANCoder. The encoder on mo
 CAN ID Layout and Organization
 
 The modules and their associated CAN IDs are defined by Cartesian quadrants.
-
+```
           |
      2    |    1
           |
@@ -15,7 +15,7 @@ The modules and their associated CAN IDs are defined by Cartesian quadrants.
           |
      3    |    4
           |
-
+```
 Drive motors are assigned the module numbers: [1,2,3,4] Azimuth motors are assigned 10 + module number: [11,12,13,14] CANCoders are assigned 20 + module number: [21,22,23,24]
 
 While you can certainly write swerve from scratch, the usage of [YAGSL](https://github.com/BroncBotz3481/YAGSL) is highly recommended.
