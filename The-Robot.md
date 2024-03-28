@@ -1,3 +1,6 @@
+### Overview
+This is the robot you will be programming.
+
 ### Drivetrain
 The drivetrain is composed of 4 Thriftybot Thriftyswerve modules.
 
