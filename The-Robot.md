@@ -29,7 +29,7 @@ The modules and their associated CAN IDs are defined by Cartesian quadrants.
           |
      2    |    1
           |
-----------|----------
+ ---------|---------
           |
      3    |    4
           |
