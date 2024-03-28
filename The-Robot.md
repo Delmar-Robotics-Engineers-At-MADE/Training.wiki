@@ -59,3 +59,15 @@ The fork must be able to:
 
 #### ID Layout and Organization
 The SparkMAX is assigned CAN ID [6]. The limit switch is assigned DIO [1].
+
+### Controller
+The controller to be used is a [Logitech F310](https://www.logitechg.com/en-us/products/gamepads/f310-gamepad.940-000110.html). Use `CommandXboxController` or a class that extend it.
+
+Control Layout:
+* Left Stick(Y,X): Translation
+* Right Stick(X): Rotation
+* X: Lock drivetrain to x
+* Bumpers: Intake in
+* Triggers: Intake out
+* POV Up: Fork up
+* POV Down: Fork down
