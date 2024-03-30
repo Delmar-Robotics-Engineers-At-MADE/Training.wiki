@@ -9,4 +9,4 @@ All configuration that can be done in code is done in `Constants`.
 All CAN IDs should be assigned to their corresponding devices.
 
 ### Module Constants
-`kDrivingMotorPinionTeeth` should be set to the pinion used.
+`kDrivingMotorPinionTeeth` should be set to the pinion used. If you are not sure which pinion is used, it is the one that cannot be found because they are all currently installed.
