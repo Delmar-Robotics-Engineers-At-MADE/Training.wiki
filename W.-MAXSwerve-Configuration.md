@@ -12,4 +12,5 @@ All CAN IDs should be assigned to their corresponding devices.
 `kDrivingMotorPinionTeeth` should be set to the pinion used. If you are not sure which pinion is used, it is the one that cannot be found because they are all currently installed.
 
    8069: You have 14 teeth.
+
    8077: You have 12 teeth.
