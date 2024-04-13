@@ -14,3 +14,5 @@ All CAN IDs should be assigned to their corresponding devices.
    8069: You have 14 teeth.
 
    8077: You have 12 teeth.
+### Voltage Compensation
+As an optional step, voltage compensation can be enabled on both motor controllers in `MAXSwerveModule` by calling `enableVoltageCompensation()` set to 12.6.
